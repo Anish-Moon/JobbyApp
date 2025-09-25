@@ -1,0 +1,37 @@
+*{
+    color: #fff;
+    
+}
+hr{
+    border: none;
+    height: 1px;
+    background-color: #fff;
+    margin: 20px 0;
+}
+
+.list-item{
+    /* border: 1px solid lightgrey; */
+    border-top-left-radius: 40px;
+    background: #1c1c1c;
+    margin-bottom: 20px;  /* <-- spacing between cards */
+  box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+}
+.my-rounded{
+    border-radius: 20px;
+}
+.company-logo {
+  width: 70px;
+  height: auto;
+}
+
+@media (max-width: 768px) { /* Tablet and below */
+  .company-logo {
+    width: 50px;
+  }
+}
+
+@media (max-width: 480px) { /* Mobile */
+  .company-logo {
+    width: 40px;
+  }
+}

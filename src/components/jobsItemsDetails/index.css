@@ -1,0 +1,36 @@
+
+
+.my-cont {
+  background-color: #1c1c1c;
+  border-radius: 20px;
+  padding: 15px;   /* <-- Always keep some padding */
+}
+
+.img-title-cont{
+  display: flex;
+}
+
+.similar-jobs-cont{
+  background-color:#1c1c1c ;
+}
+
+.similar-jobs-cont .text-muted {
+  color: #9ca3af !important;  /* a lighter gray */
+  font-size: 0.9rem;          /* slightly smaller for muted feel */
+}
+
+
+@media (min-width: 768px) {
+  .company-logo-container img {
+    max-width: 180px;
+  }
+ 
+}
+
+@media (max-width: 576px) {
+  .my-cont {
+    padding-left: 10px;
+    padding-right: 10px;
+    
+  }
+}

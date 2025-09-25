@@ -1,0 +1,30 @@
+/* sticking the main filter cont  */
+.main-filter-cont{
+  position: sticky;
+    top: 60px;
+}
+.profile-details-container {
+    background-image: url(https://assets.ccbp.in/frontend/react-js/profile-bg.png);
+    background-size: cover;
+    object-fit: contain;
+    padding: 20px;
+    border-radius: 30px 30px 15px 15px;
+    height: 180px;
+}
+.profile-image {
+  width: 65px;
+  height: 60px;
+}
+.profile-name {
+  font-family: 'Roboto';
+  color: #6366f1;
+  margin-top: 5px;
+  margin-bottom: 0;
+  font-size: 24px;
+}
+.profile-bio {
+  font-family: 'Roboto';
+  color: #2c3643;
+  font-size: 14px;
+  line-height: 1.5;
+}

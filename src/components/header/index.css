@@ -1,0 +1,130 @@
+
+.jobby-logo {
+  height: 50px;   
+  width: auto;
+}
+
+.my-navbar {
+  position: sticky;
+  top: 0;
+  z-index: 2000;
+  background-color: #1c1c1c !important;
+  padding: 10px 10px;
+}
+
+.nav-link {
+  color: white !important;
+  font-weight: 600;
+}
+
+.navbar-nav .nav-link {
+  display: flex;
+  align-items: center;
+  padding: 0 1.2rem !important;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: white !important;
+  transition: color 0.3s ease, border-bottom 0.3s ease;
+}
+
+/* Hover effect */
+.navbar-nav .nav-link:hover {
+  color: #0d6efd !important;
+}
+
+/* Active link */
+.navbar-nav .active-link {
+  color: #0d6efd !important;
+  border-bottom: 3px solid #0d6efd;
+}
+
+
+.my-navbar .btn {
+  display: flex;
+  align-items: center;
+  padding: 0 1.2rem;
+  /* same padding as nav links */
+  font-size: 1.1rem;
+  font-weight: 600;
+  height: 100%;
+  /* fills navbar height */
+  border-radius: 0;
+  /* optional, removes rounded look */
+}
+
+/* Dark themed modal */
+.modal-content {
+  background-color: #1c1c1c; /* dark background */
+  color: #fff;              /* white text */
+  border-radius: 12px;
+  border: none;
+}
+
+.modal-title {
+  color: #fff;
+}
+
+.modal-body p {
+  color: #e5e5e5; /* slightly softer white */
+}
+
+.modal-footer .btn-secondary {
+  background-color: #333;
+  border: none;
+  color: #fff;
+}
+
+.modal-footer .btn-secondary:hover {
+  background-color: #444;
+}
+
+.modal-footer .btn-danger {
+  background-color: #e11d48; /* red danger button */
+  border: none;
+}
+
+.modal-footer .btn-danger:hover {
+  background-color: #be123c;
+}
+
+.btn-close {
+  filter: invert(1) grayscale(100%) brightness(200%);
+  opacity: 1; /* ensure full visibility */
+}
+
+/* Remove modal header & footer borders */
+.modal-header,
+.modal-footer {
+  border: none !important;
+}
+
+
+@media (max-width:768px) {
+  .my-navbar {
+    position: sticky;
+    top: 0;
+    z-index: 2000;
+  }
+
+  #navbarNav .navbar-nav {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* centers Home & Jobs */
+  }
+
+  #navbarNav .nav-item {
+    margin: 10px 0;
+    /* spacing between links */
+  }
+
+  #navbarNav .btn {
+    width: 100%;
+    /* Logout full width */
+    justify-content: center;
+    margin-top: 10px;
+  }
+  .jobby-logo {
+    height: 40px; 
+  }
+}

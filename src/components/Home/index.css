@@ -1,0 +1,119 @@
+
+
+
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.main-cont {
+  width: 100%;
+  min-height: calc(100vh-60px); 
+  display: flex;
+  justify-content: space-between;
+  align-items: center; 
+  padding: 2rem;
+  box-sizing: border-box;
+}
+
+.text-cont {
+  width: 60%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.img-cont {
+  width: 40%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.img-cont img {
+  max-width: 100%;
+  height: auto;
+}
+
+.jobby-logo {
+  color: #6066F2;
+  font-size: clamp(2rem, 4vw, 3rem); /* min 2rem, max 4rem, scales with screen */
+  font-weight: bold;
+}
+
+
+
+.my-btn {
+  background-color: #6066F2 !important; 
+  color: #fff !important;
+  border: none !important;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.my-btn:hover {
+  background-color: #4b52d6; 
+  transform: scale(1.05);
+}
+
+/* Default: show desktop button, hide mobile */
+.mobile-btn {
+  display: none;
+}
+
+.desktop-btn {
+  display: block;
+}
+
+/* On mobile */
+@media (max-width: 768px) {
+  .mobile-btn {
+    display: block;
+    margin: 1.5rem 0; /* spacing below h1 */
+  }
+
+  .desktop-btn {
+    display: none;
+  }
+  .mobile-btn {
+    display: flex;              /* make it a flexbox */
+    justify-content: center;    /* center horizontally */
+    margin: 1.5rem 0;
+    width: 100%;                /* take full width */
+  }
+
+  .mobile-btn .my-btn {
+    display: inline-block;      /* keeps button sized normally */
+  }
+}
+/* Default: show spacing */
+.spacer {
+  display: block;
+}
+
+
+/* ✅ Responsive layout */
+@media (max-width: 768px) {
+  .main-cont {
+    flex-direction: column;  
+    height: auto;           
+    text-align: center;
+  }
+
+  .text-cont {
+    width: 100%;
+    margin-bottom: 2rem;
+  }
+
+  .img-cont {
+    width: 100%;
+  }
+  .spacer {
+    display: none;
+  }
+}
+

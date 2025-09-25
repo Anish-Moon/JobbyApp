@@ -1,0 +1,114 @@
+/* Add spacing and better responsiveness */
+.my-container {
+  padding: 15px;
+  
+}
+
+
+.my-search {
+  position: sticky;
+  top: 80px;
+  z-index: 1000; /* stays above other content */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* subtle shadow */
+}
+
+
+/* Skeleton Loader Styles */
+.skeleton-job-card {
+  animation: pulse 1.5s infinite ease-in-out;
+}
+
+.skeleton-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.skeleton-logo {
+  width: 50px;
+  height: 50px;
+  border-radius: 8px;
+  background-color: #e0e0e0;
+  margin-right: 15px;
+}
+
+.skeleton-title-container {
+  flex: 1;
+}
+
+.skeleton-title {
+  height: 20px;
+  width: 60%;
+  background-color: #e0e0e0;
+  margin-bottom: 8px;
+  border-radius: 4px;
+}
+
+.skeleton-rating {
+  height: 16px;
+  width: 40%;
+  background-color: #e0e0e0;
+  border-radius: 4px;
+}
+
+.skeleton-details {
+  margin-bottom: 15px;
+}
+
+.skeleton-line {
+  height: 14px;
+  background-color: #e0e0e0;
+  margin-bottom: 8px;
+  border-radius: 4px;
+}
+
+.skeleton-line.short {
+  width: 30%;
+}
+
+.skeleton-line.medium {
+  width: 60%;
+}
+
+.skeleton-line.long {
+  width: 90%;
+}
+
+.skeleton-footer {
+  display: flex;
+  gap: 10px;
+}
+
+.skeleton-tag {
+  height: 24px;
+  width: 80px;
+  background-color: #e0e0e0;
+  border-radius: 4px;
+}
+
+@keyframes pulse {
+  0% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+@media (max-width: 768px) {
+  .my-cont {
+    padding: 10px;
+  }
+  input.form-control {
+    font-size: 14px;
+    padding: 8px;
+  }
+  .my-search {
+    top: 60px; /* adjust if header height is big */
+    font-size: 14px;
+    padding: 8px;
+  }
+}
