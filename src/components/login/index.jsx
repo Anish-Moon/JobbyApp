@@ -61,7 +61,7 @@ const Login = () => {
         <div className='login-cont'>
             <form className='my-form' onSubmit={onSubmitUserDetails}>
                 <div className='title'>
-                    <h1>Login Form</h1>
+                    <h1>Jobby App</h1>
                 </div>
                 <div className="form-group">
                     <label htmlFor="exampleInputEmail1">Username</label>

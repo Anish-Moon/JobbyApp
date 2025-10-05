@@ -27,11 +27,13 @@ hr{
 @media (max-width: 768px) { /* Tablet and below */
   .company-logo {
     width: 50px;
+    height: 50px;
   }
 }
 
 @media (max-width: 480px) { /* Mobile */
   .company-logo {
     width: 40px;
+    height: 40px;
   }
 }
